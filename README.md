@@ -1,4 +1,6 @@
-https://chatgpt.com/backend-api/estuary/content?id=file_00000000eeb871f7bcbc5d5dd681e934&ts=492882&p=fs&cid=1&sig=3bbe01a032e49f13d8759935324b03bd78e674ac2945e97198281346586df167&v=0
+<img width="1536" height="1024" alt="Owl Stalk" src="[https://chatgpt.com/backend-api/estuary/content?id=file_000000004bbc71f7bd3da2412522719f&ts=492882&p=fs&cid=1&sig=d1f2bc7b10a9b10cc00c2912e8bd46052841057daa5db7769bcd1dc6b7faa8e2&v=0]" />
+
+
 
 # Owl Stalk — Automated Multi-Market Trading System
 

@@ -1,5 +1,5 @@
-<img width="1536" height="1024" alt="Owl Stalk" src="[file:///C:/Users/admin/Downloads/ChatGPT%20Image%20Mar%2024,%202026,%2002_53_56%20PM.png]" />
 
+<img width="1536" height="1024" alt="owl stalk pic" src="https://github.com/user-attachments/assets/7676556d-1175-4212-af85-6ac6a4fb9376" />
 
 
 # Owl Stalk — Automated Multi-Market Trading System
@@ -196,3 +196,4 @@ Live deployment pending validation of the scoring model against historical data.
 
 *Built by a proprietary trader. System architecture designed for disciplined,
 quality-first automated trading.*
+
